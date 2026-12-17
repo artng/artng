@@ -1,4 +1,4 @@
-### ✳ i’m arthur
+## i’m arthur
 
 building things
 
